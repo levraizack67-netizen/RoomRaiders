@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://udbry55yvxxn"]
+
+[ext_resource type="Texture2D" uid="uid://d20efu1sy0gqv" path="res://NoteGPT_Image_20261120203444.jpg" id="1_hgwne"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e7egm"]
+texture = ExtResource("1_hgwne")
+texture_region_size = Vector2i(1020, 1020)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_g7b7a"]
+tile_size = Vector2i(1020, 1020)
+sources/0 = SubResource("TileSetAtlasSource_e7egm")
+
+[node name="space floor" type="TileMapLayer" unique_id=373104275]
+tile_set = SubResource("TileSet_g7b7a")

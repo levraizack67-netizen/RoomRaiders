@@ -1,0 +1,21 @@
+﻿Effect,Native px,Game px,Frames,Time ms,Hit ms,Target,Layered PNGs,Folder
+Velvet Bloom,160,160,30,1200,,No target event supplied,True,Velvet Bloom
+Moonwake Cut,160,160,30,1200,,No target event supplied,True,Moonwake Cut
+Emberglass Rupture,160,160,30,1200,,No target event supplied,True,Emberglass Rupture
+Sablefault,224,224,64,2560,400,area,True,Sablefault
+Witchglass,224,224,64,2560,400,area,True,Witchglass
+Cinderbillow,224,224,64,2560,400,area,True,Cinderbillow
+Stormlace,224,224,64,2560,600,direct,True,Stormlace
+Gravemirror,224,224,64,2560,880,area,True,Gravemirror
+Moonfang,224,224,64,2560,520,direct,True,Moonfang
+Briarlock,224,224,64,2560,680,area,True,Briarlock
+Frostglass,224,224,64,2560,480,area,True,Frostglass
+Sunthread,224,224,64,2560,800,direct,True,Sunthread
+Mothveil,224,224,64,2560,960,area,True,Mothveil
+Clockbloom,448,224,64,2560,800,direct,True,Clockbloom
+Pearlwake,448,224,64,2560,720,area,True,Pearlwake
+Foxfire,448,224,64,2560,640,direct,True,Foxfire
+Roseglass,448,224,64,2560,880,area,True,Roseglass
+Inkfall,448,224,64,2560,480,area,True,Inkfall
+Cathedral of Tides,256,256,64,2560,880,area,True,Cathedral of Tides
+Eclipse Silk,256,256,64,2560,920,area,True,Eclipse Silk

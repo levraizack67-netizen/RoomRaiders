@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://1wfa4w48gen"]
+
+[ext_resource type="Script" uid="uid://c5l4cqlv3qnwn" path="res://Scenes/coins.gd" id="1_kkw3d"]
+[ext_resource type="Texture2D" uid="uid://bpdje0ybnc7yd" path="res://Images/Coins/Gold/gold_coins_2.png" id="1_mfwgu"]
+[ext_resource type="Texture2D" uid="uid://dhiduo6jp2p7h" path="res://Images/Coins/Gold/gold_coins_1.png" id="2_kkw3d"]
+[ext_resource type="Texture2D" uid="uid://b442fxnegth31" path="res://Images/Coins/Gold/gold_coins_3.png" id="3_snbde"]
+[ext_resource type="Texture2D" uid="uid://cmu6a42uw2ji5" path="res://Images/Coins/Gold/gold_coins_4.png" id="4_6877r"]
+[ext_resource type="Texture2D" uid="uid://c4shaiojnme33" path="res://Images/Coins/Gold/gold_coins_5.png" id="5_meaht"]
+[ext_resource type="Texture2D" uid="uid://bxn7it5t7a4qc" path="res://Images/Coins/Gold/gold_coins_6.png" id="6_6y6oo"]
+[ext_resource type="Texture2D" uid="uid://dqaeudmve0es6" path="res://Images/Coins/Gold/gold_coins_7.png" id="7_pvyqf"]
+[ext_resource type="Texture2D" uid="uid://bm51xevx52e5f" path="res://Images/Coins/Gold/gold_coins_8.png" id="8_3vsty"]
+[ext_resource type="Texture2D" uid="uid://dtr57gnul8ljm" path="res://Images/Coins/Gold/gold_coins_9.png" id="9_57odg"]
+[ext_resource type="Texture2D" uid="uid://i1moyxpbxoqg" path="res://Images/Coins/Gold/gold_coins_10.png" id="10_yymu7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vmeok"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_mfwgu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_kkw3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_snbde")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6877r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_meaht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6y6oo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_pvyqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_3vsty")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_57odg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_yymu7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya2ql"]
+size = Vector2(71, 160)
+
+[node name="Coins" type="Area2D" unique_id=1638551568]
+scale = Vector2(3, 3)
+script = ExtResource("1_kkw3d")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1105224134]
+position = Vector2(-17, -103.5)
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_vmeok")
+autoplay = "default"
+frame_progress = 0.17708267
+speed_scale = 2.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=351504625]
+position = Vector2(-17.5, -94)
+shape = SubResource("RectangleShape2D_ya2ql")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

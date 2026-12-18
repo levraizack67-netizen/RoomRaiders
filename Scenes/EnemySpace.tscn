@@ -1,0 +1,256 @@
+[gd_scene format=3 uid="uid://tkd3kymvn7ao"]
+
+[ext_resource type="Script" uid="uid://du4v60d2jimoe" path="res://Scenes/enemy_bat.gd" id="1_jd0l4"]
+[ext_resource type="Texture2D" uid="uid://c33o8fsmkteje" path="res://Walking/Wraith_01_Moving Forward_000.png" id="2_g2735"]
+[ext_resource type="Texture2D" uid="uid://5qe0shavloxf" path="res://Walking/Wraith_01_Moving Forward_001.png" id="3_imwpx"]
+[ext_resource type="Texture2D" uid="uid://otia4f57jn6e" path="res://Walking/Wraith_01_Moving Forward_002.png" id="4_jyqvu"]
+[ext_resource type="Texture2D" uid="uid://21hbmcve6lqg" path="res://Walking/Wraith_01_Moving Forward_003.png" id="5_rpncx"]
+[ext_resource type="Texture2D" uid="uid://cshbxbg8iarlk" path="res://Walking/Wraith_01_Moving Forward_004.png" id="6_ejqdx"]
+[ext_resource type="Texture2D" uid="uid://bec27ot2p4sfx" path="res://Walking/Wraith_01_Moving Forward_005.png" id="7_4koyu"]
+[ext_resource type="Texture2D" uid="uid://ct868636jbnw7" path="res://Walking/Wraith_01_Moving Forward_006.png" id="8_332wd"]
+[ext_resource type="Texture2D" uid="uid://4milxxcq8gma" path="res://Walking/Wraith_01_Moving Forward_007.png" id="9_nw5rq"]
+[ext_resource type="Texture2D" uid="uid://dejrlw4rggu7d" path="res://Walking/Wraith_01_Moving Forward_008.png" id="10_bnt2y"]
+[ext_resource type="Texture2D" uid="uid://d1ky3inkhc8nm" path="res://Walking/Wraith_01_Moving Forward_009.png" id="11_haxi6"]
+[ext_resource type="Texture2D" uid="uid://dsklamfk1ysou" path="res://Walking/Wraith_01_Moving Forward_010.png" id="12_w74ib"]
+[ext_resource type="Texture2D" uid="uid://b3vw87sh51caj" path="res://Walking/Wraith_01_Moving Forward_011.png" id="13_0562x"]
+[ext_resource type="Texture2D" uid="uid://b314sdt8axnid" path="res://BackgroundEraser_20261121_073649911.png" id="14_g2735"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_imwpx"]
+atlas = ExtResource("14_g2735")
+region = Rect2(0, 0, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jyqvu"]
+atlas = ExtResource("14_g2735")
+region = Rect2(532, 0, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rpncx"]
+atlas = ExtResource("14_g2735")
+region = Rect2(1064, 0, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejqdx"]
+atlas = ExtResource("14_g2735")
+region = Rect2(1596, 0, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4koyu"]
+atlas = ExtResource("14_g2735")
+region = Rect2(2128, 0, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_332wd"]
+atlas = ExtResource("14_g2735")
+region = Rect2(0, 531, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nw5rq"]
+atlas = ExtResource("14_g2735")
+region = Rect2(532, 531, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnt2y"]
+atlas = ExtResource("14_g2735")
+region = Rect2(1064, 531, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_haxi6"]
+atlas = ExtResource("14_g2735")
+region = Rect2(1596, 531, 532, 531)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w74ib"]
+atlas = ExtResource("14_g2735")
+region = Rect2(2128, 531, 532, 531)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gyc6d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_imwpx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jyqvu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rpncx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ejqdx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4koyu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_332wd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nw5rq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bnt2y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_haxi6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w74ib")
+}],
+"loop": 2,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g7b7a"]
+radius = 156.46985
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g7b7a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g2735")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_imwpx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jyqvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rpncx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ejqdx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4koyu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_332wd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_nw5rq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_bnt2y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_haxi6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_w74ib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_0562x")
+}],
+"loop": 2,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hqkgv"]
+radius = 434.4157
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xrv66"]
+radius = 3382.5537
+
+[sub_resource type="Gradient" id="Gradient_g2735"]
+offsets = PackedFloat32Array(0.58081347, 0.8655025)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_g7b7a"]
+gradient = SubResource("Gradient_g2735")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 1)
+
+[sub_resource type="Animation" id="Animation_g2735"]
+resource_name = "ES_LIGHT"
+length = 1.5
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PointLight2D:energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 0.99, 1.5132),
+"transitions": PackedFloat32Array(1, 3.558451, 1, 1),
+"update": 0,
+"values": [0.73, 1.5, 1.71, 3.0]
+}
+
+[sub_resource type="Animation" id="Animation_imwpx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PointLight2D:energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.5]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jyqvu"]
+_data = {
+&"ES_LIGHT": SubResource("Animation_g2735"),
+&"RESET": SubResource("Animation_imwpx")
+}
+
+[node name="EnemySpace" type="CharacterBody2D" unique_id=327553928 groups=["enemy"]]
+collision_layer = 2
+script = ExtResource("1_jd0l4")
+
+[node name="damage_ring" type="AnimatedSprite2D" parent="." unique_id=470365428]
+texture_filter = 1
+position = Vector2(-7.0000153, -16.999985)
+scale = Vector2(4.4625545, 4.305233)
+sprite_frames = SubResource("SpriteFrames_gyc6d")
+animation = &"new_animation"
+autoplay = "new_animation"
+frame = 9
+frame_progress = 1.0
+speed_scale = 1.5
+metadata/_edit_lock_ = true
+
+[node name="dmg_ring_detectionn" type="Area2D" parent="damage_ring" unique_id=1783770068]
+metadata/_edit_lock_ = true
+
+[node name="dmg_ringcollision" type="CollisionShape2D" parent="damage_ring/dmg_ring_detectionn" unique_id=1746934088]
+shape = SubResource("CircleShape2D_g7b7a")
+metadata/_edit_lock_ = true
+
+[node name="enemy_animation" type="AnimatedSprite2D" parent="." unique_id=506528427]
+position = Vector2(35, 35.000015)
+rotation = -3.1468287
+scale = Vector2(2.812, 2.739)
+sprite_frames = SubResource("SpriteFrames_g7b7a")
+animation = &"new_animation"
+autoplay = "new_animation"
+frame_progress = 0.45198545
+speed_scale = 2.5
+flip_v = true
+metadata/_edit_lock_ = true
+
+[node name="enemy_collision" type="CollisionShape2D" parent="." unique_id=33992053]
+rotation = -0.034906585
+shape = SubResource("CircleShape2D_hqkgv")
+metadata/_edit_lock_ = true
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=182317937]
+metadata/_edit_lock_ = true
+
+[node name="collisionShape2d" type="CollisionShape2D" parent="DetectionArea" unique_id=1152608192]
+shape = SubResource("CircleShape2D_xrv66")
+metadata/_edit_lock_ = true
+
+[node name="Timer" type="Timer" parent="." unique_id=462045051]
+autostart = true
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1977263738]
+position = Vector2(48.50009, -143)
+scale = Vector2(94.54687, 78.015625)
+color = Color(0.30588236, 0.12941177, 0.4745098, 1)
+energy = 0.5
+texture = SubResource("GradientTexture2D_g7b7a")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=383271684]
+libraries/ = SubResource("AnimationLibrary_jyqvu")
+autoplay = &"ES_LIGHT"

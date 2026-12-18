@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dy3h05hr5u5kw"]
+
+[sub_resource type="Gradient" id="Gradient_qeqeb"]
+offsets = PackedFloat32Array(0, 0.010739267, 0.5691882, 0.8012082, 0.9781763)
+colors = PackedColorArray(0.14028805, 0.14028805, 0.14028805, 0.147538, 1, 1, 1, 1, 0.9508603, 0.9508603, 0.9508603, 1, 0.9577315, 0.9577315, 0.9577315, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_g7b7a"]
+gradient = SubResource("Gradient_qeqeb")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Animation" id="Animation_qeqeb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+
+[sub_resource type="Animation" id="Animation_mu2g8"]
+resource_name = "lightEn2"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0009999999, 0.5, 1, 1.5, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [1.0, 0.5, 1.0, 1.5, 3.0, 3.5]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2ua13"]
+_data = {
+&"RESET": SubResource("Animation_qeqeb"),
+&"lightEn2": SubResource("Animation_mu2g8")
+}
+
+[node name="ligth_en2" type="PointLight2D" unique_id=1356762156]
+position = Vector2(107, 78.5)
+scale = Vector2(4.34375, 3.453125)
+color = Color(0.14782032, 0.7055104, 0.72111154, 1)
+texture = SubResource("GradientTexture2D_g7b7a")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1854797418]
+libraries/ = SubResource("AnimationLibrary_2ua13")
+autoplay = &"lightEn2"

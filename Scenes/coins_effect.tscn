@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://d3g7wnkdy6w38"]
+
+[sub_resource type="Gradient" id="Gradient_h4own"]
+offsets = PackedFloat32Array(0.0025362007, 0.055728927, 0.07403137, 0.16974169, 0.4485701, 0.65913284, 0.96183115)
+colors = PackedColorArray(1, 1, 1, 1, 0.4658479, 0.899947, 0.80085933, 1, 1, 0.86061037, 0.86061037, 1, 0.81960785, 0.65882355, 0.3372549, 1, 5.198121e-06, 0.9342531, 0.7487495, 1, 1, 0, 0, 1, 1, 0.22352941, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_h4own"]
+gradient = SubResource("Gradient_h4own")
+width = 1
+height = 1
+fill_from = Vector2(0.8570182, 0.854574)
+fill_to = Vector2(0.87081003, 0.1765014)
+
+[sub_resource type="Curve" id="Curve_swmvi"]
+_data = [Vector2(0.041755855, 1), 0.0, 0.0, 0, 0, Vector2(0.5580088, 0.78293264), 0.0, 0.0, 0, 0, Vector2(0.89516914, 0.4366365), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_6e2qb"]
+curve = SubResource("Curve_swmvi")
+
+[sub_resource type="Gradient" id="Gradient_6e2qb"]
+offsets = PackedFloat32Array(0.021049222, 0.29047927, 0.6094964, 0.9828317, 0.9975611, 1)
+colors = PackedColorArray(10.341079, 8.743193, 0.10643072, 1, 11.126707, 2.0734944, 0, 1, 0.75686276, 0.92156863, 0.0627451, 1, 0.9821952, 0.31690627, 0.27598143, 1, 1.1876873, 6.5018997, 5.39547, 1, 5.7535086, 9.70171, 6.08958, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_dp63i"]
+gradient = SubResource("Gradient_6e2qb")
+
+[sub_resource type="Gradient" id="Gradient_swmvi"]
+offsets = PackedFloat32Array(0, 0.12176166, 0.4566062, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.121761665, 0.121761665, 0.121761665, 1, 0.4566062, 0.4566062, 0.4566062, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_g4o42"]
+gradient = SubResource("Gradient_swmvi")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_g4o42"]
+particle_flag_disable_z = true
+direction = Vector3(1, 1, 0)
+spread = 180.0
+initial_velocity_min = 50.0
+initial_velocity_max = 150.0
+gravity = Vector3(0, 98, 0)
+damping_max = 100.00001
+scale_min = 25.0
+scale_max = 35.0
+color_ramp = SubResource("GradientTexture1D_g4o42")
+color_initial_ramp = SubResource("GradientTexture1D_dp63i")
+alpha_curve = SubResource("CurveTexture_6e2qb")
+
+[node name="GPUParticles2D" type="GPUParticles2D" unique_id=1924042772]
+z_index = 10
+scale = Vector2(5, 5)
+emitting = false
+amount = 499
+texture = SubResource("GradientTexture2D_h4own")
+one_shot = true
+explosiveness = 1.0
+randomness = 1.0
+fract_delta = false
+process_material = SubResource("ParticleProcessMaterial_g4o42")

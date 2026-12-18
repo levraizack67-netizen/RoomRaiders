@@ -1,0 +1,10 @@
+Kitsuwick Complete VFX
+20 animated pixel spells
+
+Each folder contains the animation, transparent sheets, and Timing and placement.json. Import Flat.png with point or nearest-neighbor filtering. Slice the zero-padding atlas in row-major order, left to right and top to bottom. Every source frame lasts 40 ms. Play the clip once, including its aftermath, then remove it.
+
+For all 20 spells, use Behind.png, your actor, then Front.png. Give both sheets the same frame index, position, and anchor. Flat.png is the single-pass alternative. The three 160 px studies have no supplied hit events.
+
+The five Arcana HD effects have 448 px source frames designed for 224 game pixels. Use 0.5 scale, with the origin scaled by the same factor. All other frames use their native dimensions. Targeting and hit events are visual cues. Implement hit detection, damage, area behavior and character movement in your game.
+
+Collection by NogitsuneGurl. Cathedral of Tides and Eclipse Silk were created with AI-authored frame drawing and assembled and rendered in Kitsuwick. See the itch.io project page for the release's usage terms.

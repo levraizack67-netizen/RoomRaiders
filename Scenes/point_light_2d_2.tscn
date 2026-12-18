@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bqbm165r1dg1d"]
+
+[sub_resource type="Gradient" id="Gradient_ynf5e"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gyc6d"]
+gradient = SubResource("Gradient_ynf5e")
+fill_from = Vector2(0, 0.0004590644)
+fill_to = Vector2(0, 0.010090212)
+
+[node name="PointLight2D2" type="PointLight2D" unique_id=107667185]
+position = Vector2(19771.5, -9912.25)
+scale = Vector2(757.9531, 379.85153)
+energy = 0.93
+texture = SubResource("GradientTexture2D_gyc6d")
+metadata/_edit_lock_ = true

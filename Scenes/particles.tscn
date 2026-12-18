@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dp0yrop621idj"]
+
+[ext_resource type="Texture2D" uid="uid://bxknv4v1vu4s8" path="res://smoke_08_transfer_2026-11-21_071612.png" id="1_lrx72"]
+
+[node name="Particles" type="CPUParticles2D" unique_id=1462346511]
+scale = Vector2(-36.843018, 6.488636)
+amount = 16
+texture = ExtResource("1_lrx72")
+lifetime = 2.0
+fract_delta = false
+gravity = Vector2(-900, 0)
+scale_amount_min = 2.0
+scale_amount_max = 3.5
+color = Color(0.67058825, 0.4392157, 0.30980393, 1)

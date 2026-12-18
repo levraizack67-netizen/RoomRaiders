@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bk5ugj8d33dri"
+
+[deps]
+
+files=["res://Images/Kitsuwick Complete VFX/Effect index.Native px.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Game px.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Frames.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Time ms.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Hit ms.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Target.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Layered PNGs.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Folder.translation"]
+
+source_file="res://Images/Kitsuwick Complete VFX/Effect index.csv"
+dest_files=["res://Images/Kitsuwick Complete VFX/Effect index.Native px.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Game px.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Frames.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Time ms.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Hit ms.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Target.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Layered PNGs.translation", "res://Images/Kitsuwick Complete VFX/Effect index.Folder.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

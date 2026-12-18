@@ -1,0 +1,49 @@
+{
+  "name": "Moonwake Cut",
+  "targetMode": "No target event supplied",
+  "nativeCell": [
+    160,
+    160
+  ],
+  "gameCell": [
+    160,
+    160
+  ],
+  "columns": 6,
+  "rows": 5,
+  "durationMs": 1200,
+  "frameMs": 40,
+  "frames": 30,
+  "origin": [
+    80,
+    114
+  ],
+  "originalSockets": [],
+  "originalEvents": [],
+  "layerOrder": [
+    "Behind",
+    "actor",
+    "Front"
+  ],
+  "editableLayerIds": {
+    "Behind": [
+      "halo",
+      "rings",
+      "release-rear",
+      "tail-behind"
+    ],
+    "Front": [
+      "body",
+      "filigree",
+      "motes",
+      "flash",
+      "release-front",
+      "tail-front"
+    ]
+  },
+  "aftermath": {
+    "description": "A broken blue crescent trails into drifting slivers.",
+    "fromFrameZeroBased": 16,
+    "throughFrameZeroBased": 27
+  }
+}

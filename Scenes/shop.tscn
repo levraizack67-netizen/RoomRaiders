@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://bneq6atmn3m21"]
+
+[ext_resource type="Texture2D" uid="uid://q1o3ykech3jn" path="res://Images/BackgroundEraser_20261213_013624842.png" id="1_a0mxf"]
+[ext_resource type="Texture2D" uid="uid://dvyqfwic3hogj" path="res://shop_elements/BackgroundEraser_20261215_190954200.png" id="1_fdj0q"]
+[ext_resource type="Texture2D" uid="uid://cfhb4lvjvs4j1" path="res://shop_elements/BackgroundEraser_20261215_183656508.png" id="2_k6jq0"]
+[ext_resource type="Texture2D" uid="uid://dpsqbtfyf4816" path="res://shop_elements/1797360593589.jpg" id="3_3ps1r"]
+
+[node name="Shop" type="Control" unique_id=1858818071]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Container" type="PanelContainer" parent="." unique_id=1505238877]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="Container" unique_id=879133594]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("1_fdj0q")
+expand_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Container" unique_id=640730442]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+offset_transform_enabled = true
+alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="Container/HBoxContainer" unique_id=1759785811]
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.7, 0.7)
+
+[node name="TextureRect" type="TextureRect" parent="Container/HBoxContainer/GridContainer" unique_id=1101494518]
+custom_minimum_size = Vector2(200, 200)
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("2_k6jq0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Container/HBoxContainer/GridContainer" unique_id=703881997]
+custom_minimum_size = Vector2(200, 200)
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("3_3ps1r")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Container/HBoxContainer/GridContainer" unique_id=1109254621]
+custom_minimum_size = Vector2(200, 200)
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("1_a0mxf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/HBoxContainer" unique_id=1262791667]
+layout_mode = 2

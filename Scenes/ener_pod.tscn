@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://d1fsdp301svqe"]
+
+[ext_resource type="Texture2D" uid="uid://oqoyksxe0qy2" path="res://file_00000000d42081f4addbb4851d12646b.png" id="1_s57nw"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ws4c"]
+texture = ExtResource("1_s57nw")
+texture_region_size = Vector2i(512, 341)
+0:0/animation_columns = 3
+0:0/animation_speed = 7.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/animation_frame_8/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_g7b7a"]
+sources/2 = SubResource("TileSetAtlasSource_5ws4c")
+
+[node name="EnerPod" type="TileMapLayer" unique_id=996167762]
+tile_set = SubResource("TileSet_g7b7a")

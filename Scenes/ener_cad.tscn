@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://vrfn7fhawv8s"]
+
+[ext_resource type="Texture2D" uid="uid://b2qq0u6og2anw" path="res://file_000000003ea881f4b4f75c23e29acb6d.png" id="1_qlprd"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1it45"]
+texture = ExtResource("1_qlprd")
+margins = Vector2i(1020, 0)
+texture_region_size = Vector2i(512, 341)
+0:8/0 = 0
+0:0/animation_columns = 1
+0:0/animation_speed = 7.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-256, -170.5, 256, -170.5, 256, 170.5, -256, 170.5)
+
+[sub_resource type="TileSet" id="TileSet_g7b7a"]
+tile_size = Vector2i(512, 341)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_1it45")
+
+[node name="EnerCad" type="TileMapLayer" unique_id=723679851]
+tile_map_data = PackedByteArray(0, 0, 112, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+tile_set = SubResource("TileSet_g7b7a")

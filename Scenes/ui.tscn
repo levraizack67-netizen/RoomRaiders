@@ -1,0 +1,373 @@
+[gd_scene format=3 uid="uid://cbhheeo77t0ff"]
+
+[ext_resource type="Texture2D" uid="uid://dqhtx2yamkn74" path="res://Scenes/6e7c242e539f40e1ef218fff988bc0a0.jpg" id="1_jxero"]
+[ext_resource type="Texture2D" uid="uid://pp3rgb3txqve" path="res://Images/BackgroundEraser_20261128_111900624.png" id="1_nf4gj"]
+[ext_resource type="FontFile" uid="uid://dl8a0uxkivcqq" path="res://fonts/HelloChristmas-1Ge70_transfer_2026-11-21_155855.ttf" id="2_qdvrb"]
+[ext_resource type="FontFile" uid="uid://bbioj2ltl8hwf" path="res://fonts/SuperShiny-0v0rG_transfer_2026-11-21_155839.ttf" id="4_2246s"]
+[ext_resource type="PackedScene" uid="uid://cexnsylxwou5p" path="res://Scenes/joystick.tscn" id="6_ryf15"]
+[ext_resource type="Texture2D" uid="uid://cw4f25qfn066v" path="res://Images/BackgroundEraser_20261212_215639444.png" id="6_smcll"]
+[ext_resource type="Texture2D" uid="uid://bg3l127f2kt67" path="res://BackgroundEraser_20261121_024346346.png" id="7_mmixe"]
+
+[sub_resource type="GDScript" id="GDScript_nf4gj"]
+script/source = "extends CanvasLayer
+
+@onready var bullet_label: Label = $Label
+@onready var health_sprite: AnimatedSprite2D = $CanvasLayer/h_add_btn/h_add
+
+
+signal shoot_pressed
+
+func _ready() -> void:
+	health_sprite.animation_finished.connect(_on_health_sprite_animation_finished)
+
+func _process(_delta: float) -> void:
+	# Laisse l'animation de clic se terminer sans l'interrompre
+	if health_sprite.animation == \"health_btn_clic\" and health_sprite.is_playing():
+		return
+		
+	if Global.health_add_amount < 1:
+		health_sprite.play(\"not_enought\")
+	else:
+		health_sprite.play(\"default\")
+
+func _on_player_ammo_changed(new_ammo: int) -> void:
+	bullet_label.text = str(new_ammo)
+
+# Vérifie dans l'onglet Nœud -> Signaux que h_add_btn est bien connecté à cette fonction
+func _on_h_add_btn_pressed() -> void:
+	if Global.health_add_amount >= 1:
+		health_sprite.play(\"health_btn_clic\")
+		Global.health_add_amount -= 1
+		h_particles()
+	else:
+		health_sprite.play(\"not_enought\")
+
+func _on_health_sprite_animation_finished() -> void:
+	if health_sprite.animation == \"health_btn_clic\":
+		if Global.health_add_amount < 1:
+			health_sprite.play(\"not_enought\")
+		else:
+			health_sprite.play(\"default\")
+
+func _on_texture_button_pressed() -> void:
+	shoot_pressed.emit()
+
+func _on_button_pressed() -> void:
+	Global.health_add_amount += 1
+
+
+func _on_h_add_animation_finished() -> void:
+	pass # Replace with function body.
+
+func h_particles():
+	# === PARTICULES ===
+	var player = get_tree().get_first_node_in_group(\"player\")
+	var explosion_scene = load(\"res://Scenes/h_particles.tscn\")
+
+	if explosion_scene and player:
+		var explosion = explosion_scene.instantiate()
+		get_tree().current_scene.add_child(explosion)
+		explosion.global_position = player.global_position
+		explosion.emitting = true
+		print(\"Particules créé à : \", explosion.global_position)
+		AudioManager.play_sfx(preload(\"res://SFX/health-boost.mp3\")) # vérifiez l'extension du fichier
+	else:
+		print(\"ERREUR : h_particles.tscn ou player introuvable\")
+"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xrv66"]
+texture = ExtResource("1_jxero")
+
+[sub_resource type="LabelSettings" id="LabelSettings_6qx4q"]
+font = ExtResource("2_qdvrb")
+font_size = 50
+font_color = Color(0.17670947, 0.74191594, 0.7131156, 1)
+outline_size = 16
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 16
+shadow_color = Color(0.87058824, 0.9019608, 0.9529412, 0.20392157)
+shadow_offset = Vector2(16, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_g7b7a"]
+font = ExtResource("4_2246s")
+font_size = 32
+font_color = Color(1, 0.38431373, 0.13725491, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_b3802"]
+font_size = 64
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7pk6"]
+atlas = ExtResource("6_smcll")
+region = Rect2(0, 0, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3r70p"]
+atlas = ExtResource("6_smcll")
+region = Rect2(0, 0, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m78vo"]
+atlas = ExtResource("6_smcll")
+region = Rect2(1332, 0, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_smcll"]
+atlas = ExtResource("6_smcll")
+region = Rect2(1998, 0, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ryf15"]
+atlas = ExtResource("6_smcll")
+region = Rect2(0, 746, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmixe"]
+atlas = ExtResource("6_smcll")
+region = Rect2(666, 746, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nt8jn"]
+atlas = ExtResource("6_smcll")
+region = Rect2(1332, 746, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g0wmg"]
+atlas = ExtResource("6_smcll")
+region = Rect2(1998, 746, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8fs27"]
+atlas = ExtResource("6_smcll")
+region = Rect2(0, 0, 666, 746)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4vbiv"]
+atlas = ExtResource("6_smcll")
+region = Rect2(666, 0, 666, 746)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2246s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7pk6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3r70p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m78vo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_smcll")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ryf15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mmixe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nt8jn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g0wmg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8fs27")
+}],
+"loop": 0,
+"name": &"health_btn_clic",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4vbiv")
+}],
+"loop": 0,
+"name": &"not_enought",
+"speed": 5.0
+}]
+
+[sub_resource type="FontFile" id="FontFile_mmixe"]
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/32/0/ascent = 0.0
+cache/0/32/0/descent = 0.0
+cache/0/32/0/underline_position = 0.0
+cache/0/32/0/underline_thickness = 0.0
+cache/0/32/0/scale = 1.0
+cache/0/64/0/ascent = 0.0
+cache/0/64/0/descent = 0.0
+cache/0/64/0/underline_position = 0.0
+cache/0/64/0/underline_thickness = 0.0
+cache/0/64/0/scale = 1.0
+
+[sub_resource type="FontVariation" id="FontVariation_smcll"]
+base_font = SubResource("FontFile_mmixe")
+
+[sub_resource type="LabelSettings" id="LabelSettings_q7pk6"]
+font = SubResource("FontVariation_smcll")
+font_size = 64
+font_color = Color(0.9882353, 0.14117648, 0.41960785, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_whq80"]
+atlas = ExtResource("7_mmixe")
+region = Rect2(326.19482, 328.77527, 720.5144, 635.97296)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kuui0"]
+atlas = ExtResource("7_mmixe")
+region = Rect2(1337.6171, 0, 1326.3829, 1312)
+
+[node name="UI" type="CanvasLayer" unique_id=409585321]
+script = SubResource("GDScript_nf4gj")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1502020420]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -149.0
+offset_top = -41.0
+offset_right = 12.0
+offset_bottom = 119.0
+grow_horizontal = 0
+texture = ExtResource("1_nf4gj")
+expand_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=897828042 groups=["health_bar"]]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -283.5
+offset_top = -27.0
+offset_right = 283.5
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 6
+size_flags_vertical = 10
+theme_override_colors/font_color = Color(0.47843137, 0, 0.75686276, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/fill = SubResource("StyleBoxTexture_xrv66")
+value = 100.0
+metadata/_edit_lock_ = true
+
+[node name="BulletCount" type="Label" parent="." unique_id=1633088013 groups=["bullet_count"]]
+clip_contents = true
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -102.0
+offset_top = 19.0
+offset_right = -42.0
+offset_bottom = 88.0
+grow_horizontal = 0
+text = "30"
+label_settings = SubResource("LabelSettings_6qx4q")
+metadata/_edit_lock_ = true
+
+[node name="DoorMessage" type="Label" parent="." unique_id=1940192380 groups=["door_message"]]
+visible = false
+top_level = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -279.0
+offset_top = 172.0
+offset_right = 291.0
+offset_bottom = 197.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Éliminez tous les ennemis avant de passer !"
+label_settings = SubResource("LabelSettings_g7b7a")
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="." unique_id=147162274 groups=["gold_coins"]]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+label_settings = SubResource("LabelSettings_b3802")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1029934249]
+
+[node name="h_add_btn" type="Button" parent="CanvasLayer" unique_id=184139374]
+self_modulate = Color(1, 1, 1, 0)
+anchors_preset = -1
+anchor_left = 0.81700003
+anchor_top = 0.92
+anchor_right = 0.81700003
+anchor_bottom = 0.92
+offset_left = -143.18402
+offset_top = -83.160034
+offset_right = -28.184021
+offset_bottom = 22.839966
+grow_horizontal = 0
+grow_vertical = 0
+size_flags_horizontal = 8
+metadata/_edit_lock_ = true
+
+[node name="h_add" type="AnimatedSprite2D" parent="CanvasLayer/h_add_btn" unique_id=384791174]
+position = Vector2(54.000008, 45.999996)
+scale = Vector2(0.31981984, 0.28987938)
+sprite_frames = SubResource("SpriteFrames_2246s")
+animation = &"health_btn_clic"
+autoplay = "health_btn_clic"
+speed_scale = 2.0
+
+[node name="h_add_amount" type="Label" parent="CanvasLayer/h_add_btn/h_add" unique_id=471766736 groups=["h_add_amount"]]
+texture_filter = 1
+offset_left = 134.45068
+offset_top = -106.94104
+offset_right = 174.45068
+offset_bottom = -68.94104
+text = "0"
+label_settings = SubResource("LabelSettings_q7pk6")
+
+[node name="TextureButton" type="TextureButton" parent="CanvasLayer" unique_id=808849927]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -220.0
+offset_top = -200.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.96, 1)
+size_flags_horizontal = 8
+size_flags_vertical = 8
+texture_normal = SubResource("AtlasTexture_whq80")
+texture_pressed = SubResource("AtlasTexture_kuui0")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_lock_ = true
+
+[node name="Joystick" parent="CanvasLayer" unique_id=1749191400 instance=ExtResource("6_ryf15")]
+offset_left = 9.024
+offset_top = -43.727997
+offset_right = 9.024017
+offset_bottom = -43.727966
+metadata/_edit_lock_ = true
+
+[node name="Button" type="Button" parent="." unique_id=1326857561]
+offset_left = 383.0
+offset_top = 567.0
+offset_right = 589.0
+offset_bottom = 616.0
+text = "0"
+
+[connection signal="pressed" from="CanvasLayer/h_add_btn" to="." method="_on_h_add_btn_pressed"]
+[connection signal="animation_finished" from="CanvasLayer/h_add_btn/h_add" to="." method="_on_h_add_animation_finished"]
+[connection signal="pressed" from="CanvasLayer/TextureButton" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

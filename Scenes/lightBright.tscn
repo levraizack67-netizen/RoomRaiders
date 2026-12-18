@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://1ukx21nq37x5"]
+
+[sub_resource type="Gradient" id="Gradient_5kej7"]
+interpolation_mode = 2
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xrv66"]
+gradient = SubResource("Gradient_5kej7")
+fill_to = Vector2(0.46353957, 0.7195533)
+
+[node name="PointLight2D" type="PointLight2D" unique_id=1135141171]
+position = Vector2(297.5, 234.5)
+scale = Vector2(10.296875, 8.328125)
+color = Color(0.46321797, 0.008904105, 0.22474408, 1)
+texture = SubResource("GradientTexture2D_xrv66")
+texture_scale = 1.97

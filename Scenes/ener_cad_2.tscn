@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bqm1ys4knhi38"]
+
+[ext_resource type="Texture2D" uid="uid://e50yjlxtowcw" path="res://BackgroundEraser_20261121_080748291.png" id="1_vv2pa"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_efnvi"]
+texture = ExtResource("1_vv2pa")
+texture_region_size = Vector2i(2664, 2659)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1332, -1329.5, 1332, -1329.5, 1332, 1329.5, -1332, 1329.5)
+
+[sub_resource type="TileSet" id="TileSet_g7b7a"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_efnvi")
+
+[node name="EnerCad2" type="TileMapLayer" unique_id=763582925]
+scale = Vector2(0.2, 0.2)
+tile_set = SubResource("TileSet_g7b7a")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://da5okcqakedyr"]
+
+[ext_resource type="Texture2D" uid="uid://jqviwxwo5b4o" path="res://flame_02.png" id="1_aayv4"]
+
+[node name="Explosion" type="CPUParticles2D" unique_id=1364327039]
+emitting = false
+amount = 30
+texture = ExtResource("1_aayv4")
+lifetime = 0.5
+one_shot = true
+explosiveness = 1.0
+spread = 180.0
+initial_velocity_min = 80.0
+initial_velocity_max = 180.0
+color = Color(0.7761873, 0.15174139, 0.24172923, 1)

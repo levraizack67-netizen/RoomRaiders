@@ -1,0 +1,46 @@
+{
+  "name": "Eclipse Silk",
+  "targetMode": "area",
+  "nativeCell": [
+    256,
+    256
+  ],
+  "gameCell": [
+    256,
+    256
+  ],
+  "columns": 8,
+  "rows": 8,
+  "durationMs": 2560,
+  "frameMs": 40,
+  "frames": 64,
+  "origin": [
+    128,
+    193
+  ],
+  "originalSockets": [],
+  "originalEvents": [],
+  "hitMs": 920,
+  "hitFrameZeroBased": 23,
+  "layerOrder": [
+    "Behind",
+    "actor",
+    "Front"
+  ],
+  "editableLayerIds": {
+    "Behind": [
+      "wake",
+      "structure",
+      "far-particles"
+    ],
+    "Front": [
+      "subject",
+      "near-particles"
+    ]
+  },
+  "aftermath": {
+    "description": "A celestial moth spreads around the target. Its wing patterns unwind into gold silk and loose scales.",
+    "fromFrameZeroBased": 39,
+    "throughFrameZeroBased": 62
+  }
+}

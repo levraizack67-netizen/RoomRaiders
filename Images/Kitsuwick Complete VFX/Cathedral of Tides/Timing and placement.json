@@ -1,0 +1,46 @@
+{
+  "name": "Cathedral of Tides",
+  "targetMode": "area",
+  "nativeCell": [
+    256,
+    256
+  ],
+  "gameCell": [
+    256,
+    256
+  ],
+  "columns": 8,
+  "rows": 8,
+  "durationMs": 2560,
+  "frameMs": 40,
+  "frames": 64,
+  "origin": [
+    128,
+    193
+  ],
+  "originalSockets": [],
+  "originalEvents": [],
+  "hitMs": 880,
+  "hitFrameZeroBased": 22,
+  "layerOrder": [
+    "Behind",
+    "actor",
+    "Front"
+  ],
+  "editableLayerIds": {
+    "Behind": [
+      "wake",
+      "structure",
+      "far-particles"
+    ],
+    "Front": [
+      "subject",
+      "near-particles"
+    ]
+  },
+  "aftermath": {
+    "description": "A Gothic rose window rises from a pool. Its panes spill into fine rain and concentric ripples.",
+    "fromFrameZeroBased": 39,
+    "throughFrameZeroBased": 62
+  }
+}

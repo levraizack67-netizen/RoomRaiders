@@ -1,0 +1,857 @@
+{
+  "name": "Moonfang",
+  "targetMode": "direct",
+  "nativeCell": [
+    224,
+    224
+  ],
+  "gameCell": [
+    224,
+    224
+  ],
+  "columns": 8,
+  "rows": 8,
+  "durationMs": 2560,
+  "frameMs": 40,
+  "frames": 64,
+  "origin": [
+    112,
+    159
+  ],
+  "originalSockets": [
+    {
+      "layer": "behind",
+      "name": "target_feet",
+      "note": "Align to world ground or actor feet.",
+      "track": [
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 159
+        }
+      ]
+    },
+    {
+      "layer": "front",
+      "name": "impact_point",
+      "note": "Visual contact in native canvas coordinates.",
+      "track": [
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        },
+        {
+          "angle": 0.0,
+          "visible": true,
+          "x": 112,
+          "y": 130
+        }
+      ]
+    }
+  ],
+  "originalEvents": [
+    {
+      "frame": 13,
+      "projectFrame": 13,
+      "name": "hit",
+      "data": {
+        "mode": "direct",
+        "placement": "target_feet",
+        "rx": 0,
+        "ry": 0,
+        "socket": "impact_point"
+      }
+    }
+  ],
+  "hitMs": 520,
+  "hitFrameZeroBased": 13,
+  "layerOrder": [
+    "Behind",
+    "actor",
+    "Front"
+  ],
+  "editableLayerIds": {
+    "Behind": [
+      "light",
+      "stain",
+      "wave",
+      "rear_polish",
+      "far",
+      "rear_atmo",
+      "far_detail",
+      "far_light",
+      "release-rear",
+      "tail-behind"
+    ],
+    "Front": [
+      "body",
+      "curl",
+      "near_form",
+      "front_polish",
+      "debris",
+      "hot",
+      "front_glint",
+      "near_glints",
+      "release-front",
+      "tail-front"
+    ]
+  },
+  "aftermath": {
+    "description": "Two blue claw trails pull apart and shed silver splinters.",
+    "fromFrameZeroBased": 33,
+    "throughFrameZeroBased": 61
+  }
+}

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://5eqr56wdlp2l"]
+
+[ext_resource type="Texture2D" uid="uid://q1o3ykech3jn" path="res://Images/BackgroundEraser_20261213_013624842.png" id="1_7muxf"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_yddnh"]
+lifetime_randomness = 0.2
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(500, 50, 50)
+gravity = Vector3(0, -100, 0)
+scale_min = 0.19999999
+scale_max = 0.29999998
+
+[node name="h_particles" type="GPUParticles2D" unique_id=1022548918]
+z_index = 100
+emitting = false
+amount = 16
+texture = ExtResource("1_7muxf")
+lifetime = 3.0
+one_shot = true
+preprocess = 3.0
+speed_scale = 2.0
+randomness = 1.0
+fract_delta = false
+process_material = SubResource("ParticleProcessMaterial_yddnh")
