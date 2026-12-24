@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://eq5nsqwr3vmj"]
+
+[ext_resource type="Texture2D" uid="uid://d3urc4ehbiyy4" path="res://Images/décors/Canon_level3.png" id="3_cilc6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q4wk7"]
+atlas = ExtResource("3_cilc6")
+region = Rect2(0, 0, 448, 448)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mha88"]
+atlas = ExtResource("3_cilc6")
+region = Rect2(448, 0, 448, 448)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6myj6"]
+atlas = ExtResource("3_cilc6")
+region = Rect2(896, 0, 448, 448)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0n2wu"]
+atlas = ExtResource("3_cilc6")
+region = Rect2(1344, 0, 448, 448)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j8id3"]
+atlas = ExtResource("3_cilc6")
+region = Rect2(1792, 0, 448, 448)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ye6gu"]
+atlas = ExtResource("3_cilc6")
+region = Rect2(0, 0, 448, 448)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ahbfd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q4wk7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mha88")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6myj6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0n2wu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j8id3")
+}],
+"loop": 1,
+"name": &"AC_level3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ye6gu")
+}],
+"loop": 1,
+"name": &"off",
+"speed": 5.0
+}]
+
+[node name="AutoCanon" type="AnimatedSprite2D" unique_id=1368463404 groups=["AC"]]
+sprite_frames = SubResource("SpriteFrames_ahbfd")
+animation = &"AC_level3"
+autoplay = "off"
+frame_progress = 0.72302747
+speed_scale = 2.0
+flip_h = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=989800766]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=276109063]
+polygon = PackedVector2Array(180, -85, -26, -129, -108, -174, -144, -142, -150, -56, -146, -5, -128, 30, -139, 98, -177, 107, -215, 106, -231, 161, -192, 192, -58, 193, 77, 190, 197, 198, 218, 145, 174, 94, 114, 78, 64, 50, 120, 42, 174, 32, 154, 1, 199, 3, 204, -33, 192, -60)

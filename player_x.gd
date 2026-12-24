@@ -62,7 +62,7 @@ func _on_texture_button_pressed() -> void:
 		death_screen.visibility = true
 	#death_screen.visibility = true
 func _ready() -> void:
-	health = max_health v
+	health = max_health 
 
 #func take_damage(amount: int):
 	#health -= amount

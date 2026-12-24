@@ -6,5 +6,6 @@
 script = ExtResource("1_dygvs")
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=1721200842]
+volume_db = -5.0
 
 [node name="SFX" type="AudioStreamPlayer" parent="." unique_id=664847498]

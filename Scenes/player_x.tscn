@@ -132,9 +132,6 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_kry3j"]
-size = Vector2(871, 746)
-
 [node name="player_x" type="CharacterBody2D" unique_id=1285534219 groups=["player"]]
 script = ExtResource("1_fnpr1")
 projectile_scene = ExtResource("2_daiur")
@@ -162,9 +159,9 @@ frame_progress = 1.0
 speed_scale = 4.0
 metadata/_edit_lock_ = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1469956242]
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="." unique_id=333312908]
 position = Vector2(257.5, -80)
-shape = SubResource("RectangleShape2D_kry3j")
+polygon = PackedVector2Array(39.5, 200, 134.5, 113, 176.5, 51, 306.5, 12, 324.5, -14, 251.5, -56, 162.5, -118, 85.5, -209, -37.5, -288, -203.5, -304, -332.5, -237, -422.5, -107, -399.5, 75, -319.5, 181, -226.5, 227, -105.5, 250, -30.5, 224)
 metadata/_edit_lock_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2001345709 groups=["camera"]]

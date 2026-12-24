@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://d1lmq7sa74xrb"]
+
+[ext_resource type="Texture2D" uid="uid://bgcm3hl8lnmpt" path="res://Images/décors/Lever.png" id="1_wv1st"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvdho"]
+atlas = ExtResource("1_wv1st")
+region = Rect2(1864, 0, 800, 710)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_otfdp"]
+atlas = ExtResource("1_wv1st")
+region = Rect2(1000, 0, 800, 710)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_up113"]
+atlas = ExtResource("1_wv1st")
+region = Rect2(0, 0, 950, 710)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xulyh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pvdho")
+}],
+"loop": 1,
+"name": &"Max",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_otfdp")
+}],
+"loop": 1,
+"name": &"Off",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_up113")
+}],
+"loop": 1,
+"name": &"On",
+"speed": 5.0
+}]
+
+[node name="Lever" type="AnimatedSprite2D" unique_id=1860755555]
+visible = false
+sprite_frames = SubResource("SpriteFrames_xulyh")
+animation = &"Max"

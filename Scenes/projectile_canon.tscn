@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://vsif5anebcu1"]
+
+[ext_resource type="Script" uid="uid://1n1xj02jepv2" path="res://Bullet.gd" id="1_b3umv"]
+[ext_resource type="Texture2D" uid="uid://cnse6pcjpytvb" path="res://Images/décors/Canon_bullet.png" id="2_ypaev"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b3umv"]
+atlas = ExtResource("2_ypaev")
+region = Rect2(0, 100, 595, 420)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_movrp"]
+atlas = ExtResource("2_ypaev")
+region = Rect2(650, 100, 650, 410)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g7b7a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b3umv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_movrp")
+}],
+"loop": 1,
+"name": &"Lv1",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gyc6d"]
+radius = 131.96617
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_70kxj"]
+radius = 480.55
+
+[node name="Projectile_Canon" type="Area2D" unique_id=1611223423 groups=["bullet"]]
+scale = Vector2(0.2, 0.2)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_b3umv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=437034134]
+position = Vector2(1.0000305, -2.0000305)
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_g7b7a")
+animation = &"Lv1"
+autoplay = "Lv1"
+speed_scale = 1.7
+flip_v = true
+
+[node name="Area2D" type="Area2D" parent="AnimatedSprite2D" unique_id=630040736]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D/Area2D" unique_id=1110907826]
+light_mask = 7
+visibility_layer = 7
+position = Vector2(5.051964, 3.8747635)
+shape = SubResource("CircleShape2D_gyc6d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=21628192]
+position = Vector2(5.8000183, 10.400009)
+shape = SubResource("CircleShape2D_70kxj")

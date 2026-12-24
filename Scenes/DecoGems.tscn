@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bye2ki2vkgma3"]
+
+[ext_resource type="Script" uid="uid://bqywogj43m8ec" path="res://Scenes/deco_gems.gd" id="1_7m6hb"]
+[ext_resource type="Texture2D" uid="uid://c852mv820xhw0" path="res://Images/décors/CrystalBrilliant3.png" id="2_rfqgg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q4vva"]
+atlas = ExtResource("2_rfqgg")
+region = Rect2(0, 0, 576, 576)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xcwxg"]
+atlas = ExtResource("2_rfqgg")
+region = Rect2(576, 0, 576, 576)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q5r6x"]
+atlas = ExtResource("2_rfqgg")
+region = Rect2(1152, 0, 576, 576)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7m6hb"]
+atlas = ExtResource("2_rfqgg")
+region = Rect2(0, 0, 576, 576)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t1sxt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q4vva")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xcwxg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q5r6x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7m6hb")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pvv31"]
+radius = 232.39
+
+[node name="Area2D" type="Area2D" unique_id=545181992]
+script = ExtResource("1_7m6hb")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2143151270]
+sprite_frames = SubResource("SpriteFrames_t1sxt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2061135862]
+shape = SubResource("CircleShape2D_pvv31")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

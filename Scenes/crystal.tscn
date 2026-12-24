@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://bcdpf0gkhr7ur"]
+
+[ext_resource type="Texture2D" uid="uid://7x43csmjv6rp" path="res://Images/décors/Crystal_spriteshite.png" id="1_c61q8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jltkr"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(0, 378, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_02rrl"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(268, 378, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpbqu"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(536, 378, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qgit4"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(804, 378, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jiu0g"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(1072, 378, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t0s1h"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(536, 0, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1dq88"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(0, 0, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r44yc"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(268, 0, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j5lwb"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(536, 0, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3igt"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(804, 0, 268, 378)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wikuw"]
+atlas = ExtResource("1_c61q8")
+region = Rect2(1072, 0, 268, 378)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wt05a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jltkr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_02rrl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cpbqu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qgit4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jiu0g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t0s1h")
+}],
+"loop": 1,
+"name": &"Crystal_hit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1dq88")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r44yc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j5lwb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f3igt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wikuw")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="crystal" type="AnimatedSprite2D" unique_id=1206274317]
+sprite_frames = SubResource("SpriteFrames_wt05a")
+animation = &"idle"
+frame_progress = 0.49751383
+speed_scale = 2.0

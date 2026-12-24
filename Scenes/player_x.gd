@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var speed: float = 6000.0
+@export var speed: float = 3000.0
 @export var max_health: int = 100
 @export var projectile_scene: PackedScene
 @export var max_bullets: int = 30

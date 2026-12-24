@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://hneekq3alh3r"]
+
+[ext_resource type="Texture2D" uid="uid://bor4lbpxnth65" path="res://Images/décors/Particles_1.png" id="1_302t3"]
+
+[sub_resource type="Gradient" id="Gradient_2gdjb"]
+offsets = PackedFloat32Array(0, 0.4295302, 0.87793624, 1)
+colors = PackedColorArray(0.8901961, 0.7019608, 0, 1, 0.5784765, 0.44672376, 0.8896056, 1, 0.98669523, 0.8012805, 0.92168134, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_07na0"]
+gradient = SubResource("Gradient_2gdjb")
+
+[sub_resource type="Curve" id="Curve_j3oe2"]
+_data = [Vector2(0.10383485, 1), 0.0, 0.0, 0, 0, Vector2(0.98974603, 0.40359795), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_dfva6"]
+curve = SubResource("Curve_j3oe2")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_f5jbm"]
+spread = 180.0
+initial_velocity_min = 50.0
+initial_velocity_max = 180.0
+gravity = Vector3(0, 98, 0)
+scale_min = 0.5
+scale_curve = SubResource("CurveTexture_dfva6")
+color = Color(0.654902, 1, 1, 1)
+color_initial_ramp = SubResource("GradientTexture1D_07na0")
+
+[node name="MagicParticles1" type="GPUParticles2D" unique_id=663604202]
+texture_filter = 1
+amount = 10
+texture = ExtResource("1_302t3")
+lifetime = 2.0
+randomness = 1.0
+fract_delta = false
+process_material = SubResource("ParticleProcessMaterial_f5jbm")

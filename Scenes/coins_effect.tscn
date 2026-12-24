@@ -1,15 +1,6 @@
 [gd_scene format=3 uid="uid://d3g7wnkdy6w38"]
 
-[sub_resource type="Gradient" id="Gradient_h4own"]
-offsets = PackedFloat32Array(0.0025362007, 0.055728927, 0.07403137, 0.16974169, 0.4485701, 0.65913284, 0.96183115)
-colors = PackedColorArray(1, 1, 1, 1, 0.4658479, 0.899947, 0.80085933, 1, 1, 0.86061037, 0.86061037, 1, 0.81960785, 0.65882355, 0.3372549, 1, 5.198121e-06, 0.9342531, 0.7487495, 1, 1, 0, 0, 1, 1, 0.22352941, 1, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_h4own"]
-gradient = SubResource("Gradient_h4own")
-width = 1
-height = 1
-fill_from = Vector2(0.8570182, 0.854574)
-fill_to = Vector2(0.87081003, 0.1765014)
+[ext_resource type="Texture2D" uid="uid://2vk0ngyqjkos" path="res://Images/décors/Particles_2.png" id="1_6e2qb"]
 
 [sub_resource type="Curve" id="Curve_swmvi"]
 _data = [Vector2(0.041755855, 1), 0.0, 0.0, 0, 0, Vector2(0.5580088, 0.78293264), 0.0, 0.0, 0, 0, Vector2(0.89516914, 0.4366365), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
@@ -40,8 +31,7 @@ initial_velocity_min = 50.0
 initial_velocity_max = 150.0
 gravity = Vector3(0, 98, 0)
 damping_max = 100.00001
-scale_min = 25.0
-scale_max = 35.0
+scale_min = 0.5
 color_ramp = SubResource("GradientTexture1D_g4o42")
 color_initial_ramp = SubResource("GradientTexture1D_dp63i")
 alpha_curve = SubResource("CurveTexture_6e2qb")
@@ -50,9 +40,10 @@ alpha_curve = SubResource("CurveTexture_6e2qb")
 z_index = 10
 scale = Vector2(5, 5)
 emitting = false
-amount = 499
-texture = SubResource("GradientTexture2D_h4own")
+amount = 4
+texture = ExtResource("1_6e2qb")
 one_shot = true
+speed_scale = 2.0
 explosiveness = 1.0
 randomness = 1.0
 fract_delta = false

@@ -9,7 +9,7 @@ var health: int = 100
 @export var projectile_scene: PackedScene
 
 func _physics_process(_delta):
-		# Direction du joystick (et clavier si tu as mis des touches)
+		# Direction du joystick 
 			var input_dir = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
 				
 					# Mouvement
@@ -55,7 +55,6 @@ func shoot():
 func _on_texture_button_pressed() -> void:
 	shoot()
 	take_damage(20)
-	health -= 20
 	if death_screen:
 		death_screen.visibility = true
 	#death_screen.visibility = true

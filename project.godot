@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="RoomRaiders"
-run/main_scene="uid://domgkb35uog80"
+run/main_scene="uid://byv2mt16f138a"
 config/features=PackedStringArray("4.8", "Mobile")
 config/icon="res://icon.svg"
 
